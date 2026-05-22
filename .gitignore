@@ -1,0 +1,4 @@
+.vscode/
+*.class
+*.db
+workspace.code-workspace
